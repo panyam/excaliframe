@@ -169,3 +169,6 @@ sync-status: ## Show what changed since last sync
 
 migrate: ## One-time migration: restructure enterprise target into excaliframe/ subdirectory
 	@python3 tools/sync.py migrate "$(TARGET)"
+
+check-binaries: ## Fail if an executable, an archive, or a binary file over 1 MB is tracked
+	scripts/local-ci check-binaries
